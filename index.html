@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Vitaliy Smancer — CV</title>
+  <title>Vitali Smancer — CV</title>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -89,6 +89,17 @@
 }
 
 /* FIX QUI */
+.contact {
+  margin-top: 10px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.contact a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
 .img-block {
   display: flex;
   align-items: center;
@@ -287,12 +298,13 @@
   <!-- HEADER -->
   <header>
     <div class="name-block">
-      <h1>Vitaliy <em>Smancer</em></h1>
-      <p class="tagline">Fachinformatiker · Anwendungsentwicklung · Java</p>
+      <h1>Vitali <em>Smancer</em></h1>
+      <p class="tagline">Junior Application Developer · Fachinformatiker Anwendungsentwicklung (IHK)</p>
+      <p class="contact"><a href="https://www.linkedin.com/in/vitali-smancer-153660179">LinkedIn</a> · <a href="https://github.com/vitaliysmancer">GitHub</a> · <a href="mailto:vitaliy.smancer@gmail.com">vitaliy.smancer@gmail.com</a> · Berlin</p>
  
     </div>
     <div class="img-block">
-      <img src="image.png" alt="Описание изображения">
+      <img src="image.png" alt="Foto Vitali Smancer">
   </div>
 
   </header>
@@ -301,6 +313,23 @@
 
     <!-- MAIN COLUMN -->
     <main>
+
+      <!-- PRAXIS IT -->
+      <section>
+        <h2 class="section-label">Praxiserfahrung IT</h2>
+
+        <div class="entry">
+          <div class="entry-header">
+            <div>
+              <div class="entry-title">Praktikant Anwendungsentwicklung</div>
+              <div class="entry-company">starboxx GmbH &amp; Co. KG, Berlin</div>
+            </div>
+            <span class="entry-date">03/2026 – 11/2026</span>
+          </div>
+          <p class="entry-desc"><strong>IHK-Abschlussprojekt „Starboxx Scout“</strong> – KI-gestützter Onboarding-Assistent für eine Casting-Plattform: REST-Backend mit Python/FastAPI und MariaDB, React-Frontend mit Spracheingabe, Kamera-Upload und Geolocation, Anbindung der Gemini API, rund 390 automatisierte Tests mit pytest, Deployment per Docker auf einem Linux-VPS mit HTTPS.</p>
+          <p class="entry-desc">Außerdem: Modernisierung des Stylesheets nach ITCSS (ca. 22 % kleiner), JSON-LD/Schema.org-Auszeichnungen für bessere KI-Sichtbarkeit, JavaScript-Performance-Analyse (Core Web Vitals).</p>
+        </div>
+      </section>
 
       <!-- BERUFSERFAHRUNG -->
       <section>
@@ -358,19 +387,21 @@
         <div class="entry">
           <div class="entry-header">
             <div>
-              <div class="entry-title">Umschulung zum Fachinformatiker Anwendungsentwicklung</div>
-              <div class="entry-company">WBS-Training, Berlin · Schwerpunkt Java</div>
+              <div class="entry-title">Umschulung zum Fachinformatiker für Anwendungsentwicklung (IHK)</div>
+              <div class="entry-company">WBS TRAINING AG, Berlin</div>
             </div>
-            <span class="entry-date">12/2024 – Heute</span>
+            <span class="entry-date">12/2024 – 12/2026</span>
           </div>
+          <p class="entry-desc">Java/OOP, UML, SQL, Webentwicklung, Python, C#. IHK-Projektpräsentation im Januar 2027.</p>
         </div>
 
         <div class="entry">
           <div class="entry-header">
             <div>
               <div class="entry-title">Masterstudium Internationale Unternehmenskommunikation</div>
-              <div class="entry-company">Riga Stradins University (RSU)</div>
+              <div class="entry-company">Rīga Stradiņš Universität (RSU), Riga</div>
             </div>
+            <span class="entry-date">09/2011 – 07/2013</span>
           </div>
         </div>
 
@@ -378,9 +409,9 @@
           <div class="entry-header">
             <div>
               <div class="entry-title">Bachelorstudium Internationale Unternehmenskommunikation</div>
-              <div class="entry-company">Riga Stradins University (RSU)</div>
+              <div class="entry-company">Rīga Stradiņš Universität (RSU), Riga</div>
             </div>
-            <span class="entry-date">09/2008 – 06/2011</span>
+            <span class="entry-date">09/2008 – 07/2011</span>
           </div>
         </div>
 
@@ -390,7 +421,7 @@
               <div class="entry-title">Allgemeine Hochschulreife</div>
               <div class="entry-company">Rigaer 51. Internationales Sprachgymnasium</div>
             </div>
-            <span class="entry-date">09/1996 – 06/2008</span>
+            <span class="entry-date">09/1996 – 07/2008</span>
           </div>
         </div>
       </section>
@@ -405,12 +436,22 @@
         <h2 class="section-label" style="font-size:1.1rem">Fachliche Skills</h2>
         <div>
           <span class="skill-tag">Java</span>
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">SQL</span>
+          <span class="skill-tag">PHP</span>
+          <span class="skill-tag">C#</span>
           <span class="skill-tag">ANSI C</span>
+          <span class="skill-tag">FastAPI</span>
+          <span class="skill-tag">React</span>
+          <span class="skill-tag">REST</span>
+          <span class="skill-tag">MariaDB / MySQL</span>
+          <span class="skill-tag">Docker</span>
+          <span class="skill-tag">Linux</span>
+          <span class="skill-tag">Git</span>
+          <span class="skill-tag">pytest</span>
           <span class="skill-tag">OOP</span>
-          <span class="skill-tag">MySQL</span>
-          <span class="skill-tag">Prozedurale Programmierung</span>
-          <span class="skill-tag">Analytisches Denken</span>
-          <span class="skill-tag">Logisches Denkvermögen</span>
+          <span class="skill-tag">UML</span>
         </div>
       </section>
 
@@ -429,23 +470,23 @@
         <div class="lang-item" style="flex-direction:column; align-items:stretch;">
           <div style="display:flex;justify-content:space-between;">
             <span class="lang-name">Deutsch</span>
-            <span class="lang-level">Fortgeschritten</span>
+            <span class="lang-level">Verhandlungssicher</span>
           </div>
-          <div class="lang-bar-bg"><div class="lang-bar" style="width:82%"></div></div>
+          <div class="lang-bar-bg"><div class="lang-bar" style="width:90%"></div></div>
         </div>
 
         <div class="lang-item" style="flex-direction:column; align-items:stretch;">
           <div style="display:flex;justify-content:space-between;">
             <span class="lang-name">Englisch</span>
-            <span class="lang-level">Fortgeschritten</span>
+            <span class="lang-level">Verhandlungssicher</span>
           </div>
-          <div class="lang-bar-bg"><div class="lang-bar" style="width:82%"></div></div>
+          <div class="lang-bar-bg"><div class="lang-bar" style="width:90%"></div></div>
         </div>
 
         <div class="lang-item" style="flex-direction:column; align-items:stretch;">
           <div style="display:flex;justify-content:space-between;">
             <span class="lang-name">Lettisch</span>
-            <span class="lang-level">Fortgeschritten</span>
+            <span class="lang-level">Fließend</span>
           </div>
           <div class="lang-bar-bg"><div class="lang-bar" style="width:82%"></div></div>
         </div>
@@ -455,7 +496,7 @@
       <section style="animation-delay:0.6s">
         <h2 class="section-label" style="font-size:1.1rem">Profil</h2>
         <p style="font-size:0.85rem;line-height:1.8;color:var(--muted);">
-          Mehrsprachiger IT-Quereinsteiger mit starkem analytischen Hintergrund, internationaler Berufserfahrung in Vertrieb, Logistik und Übersetzung – und einer klaren Leidenschaft für Softwareentwicklung.
+          Anwendungsentwickler mit IHK-Umschulung und Full-Stack-Praxis: von der Analyse über das Datenbankdesign bis zum Deployment auf Linux. Dazu über zehn Jahre internationale Erfahrung in Vertrieb, Logistik und Übersetzung.
         </p>
       </section>
 
@@ -463,7 +504,7 @@
   </div>
 
   <footer>
-    &copy; 2025 Vitaliy Smancer &nbsp;·&nbsp; Berlin
+    &copy; 2026 Vitali Smancer &nbsp;·&nbsp; Berlin
   </footer>
 
 </div>
